@@ -1,0 +1,4 @@
+Welcome to my 3MTT project!
+This is my introduction file.
+I am learning Git through the 3MTT program.
+Version control helps me track changes effectively.
